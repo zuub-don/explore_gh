@@ -1,0 +1,158 @@
+{
+  "captured_at": "2026-04-30T03:40:11.237403394+00:00",
+  "checks": {
+    "dates": {
+      "anomalies": [
+        "100% of commits share timezone offset +0800 — operator's local clock leaking into fabrications"
+      ],
+      "author_date_range": [
+        "2026-04-23T20:07:29+08:00",
+        "2026-04-24T20:49:31+08:00"
+      ],
+      "commit_count": 5,
+      "committer_author_divergent": 0,
+      "committer_date_range": [
+        "2026-04-23T20:07:29+08:00",
+        "2026-04-24T20:49:31+08:00"
+      ],
+      "day_of_week_distribution": {
+        "Fri": 2,
+        "Thu": 3
+      },
+      "far_future_count": 0,
+      "far_future_threshold": "2026-10-27",
+      "hour_distribution": {
+        "20": 4,
+        "8": 1
+      },
+      "overall_concern_score": 0.1,
+      "signals": {
+        "committer_author_synchronization": 0.0,
+        "far_future_ratio": 0.0,
+        "hour_distribution_uniformity": 0.0,
+        "span_vs_window_ratio": 0.0,
+        "timezone_uniformity": 1.0,
+        "work_week_uniform": 0.0
+      },
+      "timezone_distribution": {
+        "+0800": 5
+      }
+    },
+    "fingerprint": {
+      "distinctive_paths": [],
+      "head_sha": "7d928357e625deb0678cd2d1fdfac0caa29714bc",
+      "language_histogram": {
+        "(none)": 2,
+        ".md": 7,
+        ".png": 2,
+        ".sh": 8
+      },
+      "lockfiles": {},
+      "manifests": {},
+      "readme": {
+        "first_paragraph_excerpt": "[English](./README.md) · [简体中文](./README.zh-CN.md)",
+        "first_paragraph_sha256": "d189e56e7b1f5555614f309f18d7bf67199a4567892f799e26ea3a5d7d5548aa"
+      },
+      "top_paths": [
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "README.zh-CN.md",
+        "assets/cover_en.png",
+        "assets/cover_zh.png",
+        "commands/auto-contribute.md",
+        "skills/auto-github-contributor/SKILL.md",
+        "skills/auto-github-contributor/scripts/browser-verify.sh",
+        "skills/auto-github-contributor/scripts/check-prereqs.sh",
+        "skills/auto-github-contributor/scripts/config.sh",
+        "skills/auto-github-contributor/scripts/create-pr.sh",
+        "skills/auto-github-contributor/scripts/dev-loop-check.sh",
+        "skills/auto-github-contributor/scripts/fetch-issues.sh",
+        "skills/auto-github-contributor/scripts/scan-quick-wins.sh",
+        "skills/auto-github-contributor/scripts/setup-workspace.sh",
+        "skills/auto-github-contributor/templates/PR-BODY.template.md",
+        "skills/auto-github-contributor/templates/SPEC.template.md",
+        "skills/auto-github-contributor/templates/TODO.template.md"
+      ],
+      "total_bytes": 3577383,
+      "total_files": 19,
+      "tree_sha": "91fddb663726f15a7aab28ba4a92befaafd64f3d"
+    },
+    "identity": {
+      "anomalies": [],
+      "anthropic_local_forge_authors": [],
+      "anthropic_local_forge_count": 0,
+      "commit_count": 5,
+      "distinct_authors": 3,
+      "overall_concern_score": 0.0,
+      "signals": {
+        "anthropic_local_forge": 0.0,
+        "single_sole_author_with_high_volume": 0.0,
+        "sock_puppet_email_pattern": 0.0
+      },
+      "sock_puppet_emails": [],
+      "top_authors": [
+        {
+          "commits": 3,
+          "email": "1043269994@qq.com",
+          "name": "pftom"
+        },
+        {
+          "commits": 1,
+          "email": "1043269994@qq.com",
+          "name": "Tom Huang"
+        },
+        {
+          "commits": 1,
+          "email": "shanghailiwei@graduate.hku.hk",
+          "name": "LiWei"
+        }
+      ]
+    },
+    "squat": {
+      "anomalies": [],
+      "canonical_owner_exists": null,
+      "canonical_url": null,
+      "overall_concern_score": 0.0,
+      "owner": "nexu-io",
+      "owner_created_at": "2026-02-24T11:02:54Z",
+      "owner_followers": 95,
+      "owner_public_repos": 12,
+      "owner_type": "Organization",
+      "repo_created_at": "2026-04-23T14:09:34Z",
+      "repo_has_pages": false,
+      "repo_pushed_at": "2026-04-24T12:49:31Z",
+      "repo_stars": 132,
+      "signals": {
+        "owner_freshness_vs_repo": 0.0,
+        "phantom_canonical_url": 0.0,
+        "pushed_at_before_created_at": 0.0,
+        "zero_engagement_at_industrial_scale": 0.0
+      }
+    },
+    "stars": {
+      "error": "stargazer fetch failed"
+    }
+  },
+  "falsification_recipe": "For each anomaly, the per-check JSON above includes the specific evidence that fired. Cross-verify with `entropyx scan`, `kraken <owner>`, and `vajra inspect <fingerprint>` for an independent second-opinion.",
+  "schema": {
+    "name": "tr1.audit",
+    "version": "0.1.0"
+  },
+  "subject": {
+    "head_sha": "7d928357e625deb0678cd2d1fdfac0caa29714bc",
+    "local_path": "/tmp/ariadne-3959132-nexu-io_auto-github-contributor",
+    "owner_repo": "nexu-io/auto-github-contributor",
+    "tree_sha": "91fddb663726f15a7aab28ba4a92befaafd64f3d"
+  },
+  "verdict": {
+    "classification": "clean",
+    "composite_score": 0.0375,
+    "per_check_scores": {
+      "dates": 0.1,
+      "identity": 0.0,
+      "squat": 0.0
+    },
+    "primary_concerns": []
+  }
+}

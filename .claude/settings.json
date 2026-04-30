@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api:*)",
+      "Bash(gh repo view:*)",
+      "Bash(gh repo list:*)",
+      "Bash(gh search:*)",
+      "Bash(jq:*)",
+      "Bash(curl -sS https://github.com/trending*)",
+      "Bash(curl -sS https://api.github.com/*)",
+      "Bash(./scripts/explore_dump.sh:*)",
+      "Bash(./scripts/hunt.sh:*)",
+      "Bash(ls:*)",
+      "Bash(find runs:*)",
+      "Bash(find journals:*)",
+      "Bash(wc:*)",
+      "Bash(cat runs/*)",
+      "Bash(cat journals/*)"
+    ]
+  }
+}

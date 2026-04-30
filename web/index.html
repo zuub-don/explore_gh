@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OPS/1337 · explore_gh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..125,400..900&family=Hanken+Grotesk:wght@300..700&family=Geist+Mono:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="mast-l">
+      <div class="wordmark">
+        <span class="wm-ops">OPS</span><span class="wm-slash">/</span><span class="wm-1337">1337</span>
+      </div>
+      <div class="mast-sub">
+        <span class="mast-project">explore_gh</span>
+        <span class="mast-tagline">forensic console · v1</span>
+      </div>
+    </div>
+    <div class="mast-r">
+      <div class="mast-stat">
+        <span class="lab">runs</span>
+        <span class="num" id="stat-runs">—</span>
+      </div>
+      <div class="mast-stat">
+        <span class="lab">findings</span>
+        <span class="num" id="stat-findings">—</span>
+      </div>
+      <div class="mast-stat">
+        <span class="lab">utc</span>
+        <span class="num" id="stat-clock">—</span>
+      </div>
+      <div class="mast-status" id="mast-status" aria-label="manifest status">
+        <span class="dot"></span><span class="txt">loading</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="grid">
+
+    <aside class="rail rail-l" aria-label="runs and targets">
+      <section class="panel">
+        <div class="panel-h">
+          <span class="panel-title">runs</span>
+          <span class="panel-meta" id="runs-meta">—</span>
+        </div>
+        <ul class="run-list" id="run-list" role="listbox" aria-label="run list"></ul>
+      </section>
+      <section class="panel">
+        <div class="panel-h">
+          <span class="panel-title">targets</span>
+          <span class="panel-meta" id="targets-meta">—</span>
+        </div>
+        <ul class="target-list" id="target-list" role="listbox" aria-label="target list"></ul>
+      </section>
+    </aside>
+
+    <section class="stage" aria-live="polite">
+      <div id="stage-empty" class="stage-empty">
+        <div class="empty-mark">◌</div>
+        <div class="empty-h">no target selected</div>
+        <div class="empty-p">pick a run, then a target. each finding is the joint test fired against a fresh sample of stargazers, plus identity and content checks.</div>
+      </div>
+      <article id="stage" class="stage-content" hidden>
+        <header class="target-h">
+          <div class="target-h-l">
+            <span class="ribbon" id="t-ribbon" data-conf="—">—</span>
+            <h1 class="target-name" id="t-name">—</h1>
+            <div class="target-meta">
+              <span class="t-meta-item"><span class="lab">stars</span><span class="num" id="t-stars">—</span></span>
+              <span class="t-meta-item"><span class="lab">created</span><span class="num" id="t-created">—</span></span>
+              <span class="t-meta-item"><span class="lab">lang</span><span class="num" id="t-lang">—</span></span>
+              <span class="t-meta-item"><a class="t-link" id="t-link" target="_blank" rel="noopener">↗ github</a></span>
+            </div>
+          </div>
+          <div class="target-h-r">
+            <div class="rate-gauge" id="rate-gauge">
+              <div class="gauge-num" id="gauge-num">—</div>
+              <div class="gauge-lab">bot rate</div>
+              <div class="gauge-track">
+                <div class="gauge-fill" id="gauge-fill"></div>
+                <div class="gauge-tick" style="left:2%"></div>
+                <div class="gauge-tick" style="left:15%"></div>
+                <div class="gauge-tick" style="left:30%"></div>
+              </div>
+              <div class="gauge-scale">
+                <span>0%</span><span>2</span><span>15</span><span>30</span><span>100%</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="stage-grid">
+          <section class="panel" id="panel-signals">
+            <div class="panel-h"><span class="panel-title">pre-signals</span></div>
+            <div class="signals" id="signals"></div>
+          </section>
+
+          <section class="panel" id="panel-attribution">
+            <div class="panel-h">
+              <span class="panel-title">operator attribution</span>
+              <span class="panel-meta" id="attr-meta">—</span>
+            </div>
+            <div class="attr-bar" id="attr-bar"></div>
+            <ul class="attr-legend" id="attr-legend"></ul>
+          </section>
+
+          <section class="panel" id="panel-evidence">
+            <div class="panel-h">
+              <span class="panel-title">evidence</span>
+            </div>
+            <dl class="kv" id="kv-evidence"></dl>
+          </section>
+
+          <section class="panel panel-wide" id="panel-verdict">
+            <div class="panel-h">
+              <span class="panel-title">verdict</span>
+              <span class="panel-meta">
+                <a class="t-link" id="verdict-link" target="_blank" rel="noopener">↗ raw</a>
+              </span>
+            </div>
+            <div class="verdict-md" id="verdict-md"></div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <aside class="rail rail-r" aria-label="findings stream">
+      <section class="panel panel-stream">
+        <div class="panel-h">
+          <span class="panel-title">findings stream</span>
+          <span class="panel-meta" id="stream-meta">—</span>
+        </div>
+        <ol class="stream" id="stream"></ol>
+      </section>
+    </aside>
+
+  </main>
+
+  <footer class="footing">
+    <span class="foot-id">explore_gh / dashboard schema 1</span>
+    <span class="foot-gen" id="foot-gen">—</span>
+    <span class="foot-protocol">read-only · public data only</span>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

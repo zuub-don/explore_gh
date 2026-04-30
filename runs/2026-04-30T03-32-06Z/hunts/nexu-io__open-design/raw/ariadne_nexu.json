@@ -1,0 +1,285 @@
+{
+  "captured_at": "2026-04-30T03:40:08.162926601+00:00",
+  "checks": {
+    "dates": {
+      "anomalies": [
+        "100% of commits share timezone offset +0800 — operator's local clock leaking into fabrications"
+      ],
+      "author_date_range": [
+        "2026-02-25T14:23:06+08:00",
+        "2026-04-16T21:23:46+08:00"
+      ],
+      "commit_count": 688,
+      "committer_author_divergent": 19,
+      "committer_date_range": [
+        "2026-02-25T14:23:06+08:00",
+        "2026-04-16T21:23:46+08:00"
+      ],
+      "day_of_week_distribution": {
+        "Fri": 129,
+        "Mon": 118,
+        "Sat": 46,
+        "Sun": 31,
+        "Thu": 149,
+        "Tue": 94,
+        "Wed": 121
+      },
+      "far_future_count": 0,
+      "far_future_threshold": "2026-10-27",
+      "hour_distribution": {
+        "0": 13,
+        "1": 1,
+        "10": 12,
+        "11": 39,
+        "12": 34,
+        "13": 24,
+        "14": 49,
+        "15": 55,
+        "16": 56,
+        "17": 75,
+        "18": 57,
+        "19": 67,
+        "20": 62,
+        "21": 56,
+        "22": 35,
+        "23": 30,
+        "6": 2,
+        "8": 9,
+        "9": 12
+      },
+      "overall_concern_score": 0.1,
+      "signals": {
+        "committer_author_synchronization": 0.0,
+        "far_future_ratio": 0.0,
+        "hour_distribution_uniformity": 0.0,
+        "span_vs_window_ratio": 0.0,
+        "timezone_uniformity": 1.0,
+        "work_week_uniform": 0.0
+      },
+      "timezone_distribution": {
+        "+0000": 3,
+        "+0800": 685
+      }
+    },
+    "fingerprint": {
+      "distinctive_paths": [
+        {
+          "files_under": 29,
+          "path": "packages/shared/"
+        },
+        {
+          "files_under": 17,
+          "path": "packages/slimclaw/"
+        },
+        {
+          "files_under": 9,
+          "path": "packages/dev-utils/"
+        }
+      ],
+      "head_sha": "dadfb1c8085bfaf500440cd86a66c7e5b3961a1b",
+      "language_histogram": {
+        "(none)": 16,
+        ".cjs": 4,
+        ".css": 3,
+        ".dot": 3,
+        ".example": 3,
+        ".js": 8,
+        ".json": 42,
+        ".md": 263,
+        ".mjs": 63,
+        ".mp4": 5,
+        ".png": 57,
+        ".py": 4,
+        ".sh": 18,
+        ".svg": 101,
+        ".ts": 454,
+        ".tsx": 81,
+        ".vue": 3,
+        ".webp": 142,
+        ".yaml": 4,
+        ".yml": 30
+      },
+      "lockfiles": {
+        "pnpm-lock.yaml": {
+          "sha256": "08bce07fd743685ac6b21b365ddad262f9893f8ba1b33cc3197018150397f551",
+          "size_bytes": 462862
+        }
+      },
+      "manifests": {
+        "package.json": "nexu"
+      },
+      "readme": {
+        "first_paragraph_excerpt": "<p align=\"center\"> <img src=\"site/media/readme-hero.png\" width=\"100%\" alt=\"nexu\" /> </p>",
+        "first_paragraph_sha256": "7dfad54b1d5e59151b8559a989d2ad8ea2f12af577047a01d6c628b58169eeed"
+      },
+      "top_paths": [
+        ".agents/skills/process-pr-reviews/SKILL.md",
+        ".dockerignore",
+        ".gitattributes",
+        ".github/CODEOWNERS",
+        ".github/ISSUE_TEMPLATE/bug_report.yml",
+        ".github/ISSUE_TEMPLATE/config.yml",
+        ".github/ISSUE_TEMPLATE/feature_request.yml",
+        ".github/ISSUE_TEMPLATE/improvement.yml",
+        ".github/pull_request_template.md",
+        ".github/workflows/cancel-closed-pr-desktop-e2e.yml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/community-content-push.yml",
+        ".github/workflows/desktop-auto-tag.yml",
+        ".github/workflows/desktop-beta.yml",
+        ".github/workflows/desktop-build.yml",
+        ".github/workflows/desktop-ci-dev.yml",
+        ".github/workflows/desktop-ci-dist-full.yml",
+        ".github/workflows/desktop-ci-dist-lite.yml",
+        ".github/workflows/desktop-e2e.yml",
+        ".github/workflows/desktop-nightly.yml",
+        ".github/workflows/desktop-prepare-release.yml",
+        ".github/workflows/desktop-release.yml",
+        ".github/workflows/developer-issue-notify.yml",
+        ".github/workflows/developer-pr-notify.yml",
+        ".github/workflows/docs-ci.yml",
+        ".github/workflows/feishu-discussion-notify.yml",
+        ".github/workflows/feishu-issue-notify.yml",
+        ".github/workflows/feishu-pr-notify.yml",
+        ".github/workflows/github-metrics.yml",
+        ".github/workflows/nexu-pal-issue-opened.yml",
+        ".github/workflows/nexu-pal-needs-triage-notify.yml",
+        ".github/workflows/nexu-pal-triage-command.yml",
+        ".gitignore",
+        ".nexu-dev/skills/nano-banana/scripts/file-upload.js",
+        ".npmrc",
+        ".vaunt/config.yml",
+        ".vscode/extensions.json",
+        ".vscode/settings.json",
+        ".well-known/bothub-verify.txt",
+        "AGENTS.md",
+        "ARCHITECTURE.md",
+        "CLAUDE.md",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "README.ja.md",
+        "README.ko.md",
+        "README.md",
+        "README.zh-CN.md",
+        "SECURITY.md"
+      ],
+      "total_bytes": 116958727,
+      "total_files": 1319,
+      "tree_sha": "bcce3d42bc626c67795866d5c9e5cdb65eec0c02"
+    },
+    "identity": {
+      "anomalies": [],
+      "anthropic_local_forge_authors": [],
+      "anthropic_local_forge_count": 0,
+      "commit_count": 688,
+      "distinct_authors": 22,
+      "overall_concern_score": 0.0,
+      "signals": {
+        "anthropic_local_forge": 0.0,
+        "single_sole_author_with_high_volume": 0.0,
+        "sock_puppet_email_pattern": 0.0
+      },
+      "sock_puppet_emails": [],
+      "top_authors": [
+        {
+          "commits": 241,
+          "email": "935902669@qq.com",
+          "name": "lefarcen"
+        },
+        {
+          "commits": 66,
+          "email": "mrc@powerformer.com",
+          "name": "Marc Chan"
+        },
+        {
+          "commits": 55,
+          "email": "nettee.liu@gmail.com",
+          "name": "nettee"
+        },
+        {
+          "commits": 53,
+          "email": "56862773+alchemistklk@users.noreply.github.com",
+          "name": "a1chzt"
+        },
+        {
+          "commits": 49,
+          "email": "mrc@powerformer.com",
+          "name": "mrcfps"
+        },
+        {
+          "commits": 45,
+          "email": "anthhub@163.com",
+          "name": "Achieve"
+        },
+        {
+          "commits": 44,
+          "email": "129168833+qiongyu1999@users.noreply.github.com",
+          "name": "Eli"
+        },
+        {
+          "commits": 42,
+          "email": "109605599+Siri-Ray@users.noreply.github.com",
+          "name": "Siri-Ray"
+        },
+        {
+          "commits": 34,
+          "email": "39043006+PerishCode@users.noreply.github.com",
+          "name": "PerishFire"
+        },
+        {
+          "commits": 14,
+          "email": "chizblank@gmail.com",
+          "name": "a1chiz"
+        }
+      ]
+    },
+    "squat": {
+      "anomalies": [
+        "owner account 'nexu-io' created within ~24h of this repo (fresh-attacker signature)"
+      ],
+      "canonical_owner_exists": null,
+      "canonical_url": null,
+      "overall_concern_score": 0.3,
+      "owner": "nexu-io",
+      "owner_created_at": "2026-02-24T11:02:54Z",
+      "owner_followers": 95,
+      "owner_public_repos": 12,
+      "owner_type": "Organization",
+      "repo_created_at": "2026-02-25T02:47:19Z",
+      "repo_has_pages": false,
+      "repo_pushed_at": "2026-04-26T13:40:30Z",
+      "repo_stars": 2750,
+      "signals": {
+        "owner_freshness_vs_repo": 1.0,
+        "phantom_canonical_url": 0.0,
+        "pushed_at_before_created_at": 0.0,
+        "zero_engagement_at_industrial_scale": 0.0
+      }
+    },
+    "stars": {
+      "error": "stargazer fetch failed"
+    }
+  },
+  "falsification_recipe": "For each anomaly, the per-check JSON above includes the specific evidence that fired. Cross-verify with `entropyx scan`, `kraken <owner>`, and `vajra inspect <fingerprint>` for an independent second-opinion.",
+  "schema": {
+    "name": "tr1.audit",
+    "version": "0.1.0"
+  },
+  "subject": {
+    "head_sha": "dadfb1c8085bfaf500440cd86a66c7e5b3961a1b",
+    "local_path": "/tmp/ariadne-3957460-nexu-io_nexu",
+    "owner_repo": "nexu-io/nexu",
+    "tree_sha": "bcce3d42bc626c67795866d5c9e5cdb65eec0c02"
+  },
+  "verdict": {
+    "classification": "clean",
+    "composite_score": 0.1125,
+    "per_check_scores": {
+      "dates": 0.1,
+      "identity": 0.0,
+      "squat": 0.3
+    },
+    "primary_concerns": []
+  }
+}

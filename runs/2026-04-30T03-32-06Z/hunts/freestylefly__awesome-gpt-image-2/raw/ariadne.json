@@ -1,0 +1,194 @@
+{
+  "captured_at": "2026-04-30T03:54:57.491950405+00:00",
+  "checks": {
+    "dates": {
+      "anomalies": [
+        "100% of commits share timezone offset +0800 — operator's local clock leaking into fabrications"
+      ],
+      "author_date_range": [
+        "2026-04-25T17:17:56+08:00",
+        "2026-04-28T18:04:24+08:00"
+      ],
+      "commit_count": 20,
+      "committer_author_divergent": 0,
+      "committer_date_range": [
+        "2026-04-25T17:17:56+08:00",
+        "2026-04-28T18:04:24+08:00"
+      ],
+      "day_of_week_distribution": {
+        "Mon": 2,
+        "Sat": 10,
+        "Sun": 3,
+        "Tue": 5
+      },
+      "far_future_count": 0,
+      "far_future_threshold": "2026-10-27",
+      "hour_distribution": {
+        "10": 3,
+        "11": 1,
+        "14": 2,
+        "15": 1,
+        "17": 5,
+        "18": 4,
+        "19": 2,
+        "21": 1,
+        "23": 1
+      },
+      "overall_concern_score": 0.1,
+      "signals": {
+        "committer_author_synchronization": 0.0,
+        "far_future_ratio": 0.0,
+        "hour_distribution_uniformity": 0.0,
+        "span_vs_window_ratio": 0.0,
+        "timezone_uniformity": 1.0,
+        "work_week_uniform": 0.0
+      },
+      "timezone_distribution": {
+        "+0800": 20
+      }
+    },
+    "fingerprint": {
+      "distinctive_paths": [],
+      "head_sha": "22e479bd4d2709e01b0a6b39a867a39153cb3e91",
+      "language_histogram": {
+        "(none)": 1,
+        ".jpg": 349,
+        ".md": 6,
+        ".png": 13,
+        ".svg": 1
+      },
+      "lockfiles": {},
+      "manifests": {},
+      "readme": {
+        "first_paragraph_excerpt": "<p align=\"center\"><img src=\"./data/images/banner.svg\" alt=\"GPT-Image2 Prompt System\" width=\"800\" /></p>",
+        "first_paragraph_sha256": "321b07110609fc16a968a50058e876c88c5d446d829e178f8d87cdd5d4174e3c"
+      },
+      "top_paths": [
+        "LICENSE",
+        "README.md",
+        "data/images/banner.svg",
+        "data/images/case1.jpg",
+        "data/images/case10.jpg",
+        "data/images/case100.jpg",
+        "data/images/case101.jpg",
+        "data/images/case102.jpg",
+        "data/images/case103.jpg",
+        "data/images/case104.jpg",
+        "data/images/case105.jpg",
+        "data/images/case106.jpg",
+        "data/images/case107.jpg",
+        "data/images/case108.jpg",
+        "data/images/case109.jpg",
+        "data/images/case11.jpg",
+        "data/images/case110.jpg",
+        "data/images/case111.jpg",
+        "data/images/case112.jpg",
+        "data/images/case113.jpg",
+        "data/images/case114.jpg",
+        "data/images/case115.jpg",
+        "data/images/case116.jpg",
+        "data/images/case117.jpg",
+        "data/images/case118.jpg",
+        "data/images/case119.jpg",
+        "data/images/case12.jpg",
+        "data/images/case120.jpg",
+        "data/images/case121.jpg",
+        "data/images/case122.jpg",
+        "data/images/case123.jpg",
+        "data/images/case124.jpg",
+        "data/images/case125.jpg",
+        "data/images/case126.jpg",
+        "data/images/case127.jpg",
+        "data/images/case128.jpg",
+        "data/images/case129.png",
+        "data/images/case13.jpg",
+        "data/images/case130.jpg",
+        "data/images/case131.jpg",
+        "data/images/case132.jpg",
+        "data/images/case133.jpg",
+        "data/images/case134.jpg",
+        "data/images/case135.jpg",
+        "data/images/case136.jpg",
+        "data/images/case137.jpg",
+        "data/images/case138.jpg",
+        "data/images/case139.jpg",
+        "data/images/case14.jpg",
+        "data/images/case140.jpg"
+      ],
+      "total_bytes": 106846732,
+      "total_files": 370,
+      "tree_sha": "b7c824ad817b98593ceb7470575c281ce9e4ebc0"
+    },
+    "identity": {
+      "anomalies": [],
+      "anthropic_local_forge_authors": [],
+      "anthropic_local_forge_count": 0,
+      "commit_count": 20,
+      "distinct_authors": 2,
+      "overall_concern_score": 0.0,
+      "signals": {
+        "anthropic_local_forge": 0.0,
+        "single_sole_author_with_high_volume": 0.0,
+        "sock_puppet_email_pattern": 0.0
+      },
+      "sock_puppet_emails": [],
+      "top_authors": [
+        {
+          "commits": 13,
+          "email": "2689458656@qq.com",
+          "name": "苍何"
+        },
+        {
+          "commits": 7,
+          "email": "canghe@canghedeMac-mini.local",
+          "name": "canghe"
+        }
+      ]
+    },
+    "squat": {
+      "anomalies": [],
+      "canonical_owner_exists": null,
+      "canonical_url": null,
+      "overall_concern_score": 0.0,
+      "owner": "freestylefly",
+      "owner_created_at": "2018-10-08T13:16:15Z",
+      "owner_followers": 638,
+      "owner_public_repos": 69,
+      "owner_type": "User",
+      "repo_created_at": "2026-04-25T09:19:13Z",
+      "repo_has_pages": false,
+      "repo_pushed_at": "2026-04-28T10:04:35Z",
+      "repo_stars": 2190,
+      "signals": {
+        "owner_freshness_vs_repo": 0.0,
+        "phantom_canonical_url": 0.0,
+        "pushed_at_before_created_at": 0.0,
+        "zero_engagement_at_industrial_scale": 0.0
+      }
+    },
+    "stars": {
+      "error": "stargazer fetch failed"
+    }
+  },
+  "falsification_recipe": "For each anomaly, the per-check JSON above includes the specific evidence that fired. Cross-verify with `entropyx scan`, `kraken <owner>`, and `vajra inspect <fingerprint>` for an independent second-opinion.",
+  "schema": {
+    "name": "tr1.audit",
+    "version": "0.1.0"
+  },
+  "subject": {
+    "head_sha": "22e479bd4d2709e01b0a6b39a867a39153cb3e91",
+    "local_path": "/tmp/ariadne-3997535-freestylefly_awesome-gpt-image-2",
+    "owner_repo": "freestylefly/awesome-gpt-image-2",
+    "tree_sha": "b7c824ad817b98593ceb7470575c281ce9e4ebc0"
+  },
+  "verdict": {
+    "classification": "clean",
+    "composite_score": 0.0375,
+    "per_check_scores": {
+      "dates": 0.1,
+      "identity": 0.0,
+      "squat": 0.0
+    },
+    "primary_concerns": []
+  }
+}

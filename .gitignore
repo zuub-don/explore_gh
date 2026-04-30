@@ -1,0 +1,23 @@
+# Cached HTML from /trending — regenerable, large, not load-bearing
+runs/*/trending_html.html
+runs/*/trending_devs.html
+
+# Local working dirs created during op-recon investigations (not committed)
+runs/*/hunts/*/raw/eco_anchors/
+runs/*/hunts/*/raw/_picked.jsonl
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+__pycache__/
+.idea/
+.vscode/
+
+# Python venv if anyone adds one
+.venv/
+venv/
+
+# Local secrets if anyone adds them
+.env
+.env.local

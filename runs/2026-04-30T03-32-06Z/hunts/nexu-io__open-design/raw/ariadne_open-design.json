@@ -1,0 +1,261 @@
+{
+  "captured_at": "2026-04-30T03:39:41.249580914+00:00",
+  "checks": {
+    "dates": {
+      "anomalies": [],
+      "author_date_range": [
+        "2026-04-28T12:25:59+08:00",
+        "2026-04-30T11:31:18+08:00"
+      ],
+      "commit_count": 38,
+      "committer_author_divergent": 0,
+      "committer_date_range": [
+        "2026-04-28T12:25:59+08:00",
+        "2026-04-30T11:31:18+08:00"
+      ],
+      "day_of_week_distribution": {
+        "Thu": 8,
+        "Tue": 7,
+        "Wed": 23
+      },
+      "far_future_count": 0,
+      "far_future_threshold": "2026-10-27",
+      "hour_distribution": {
+        "10": 3,
+        "11": 4,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "16": 9,
+        "17": 1,
+        "19": 1,
+        "20": 2,
+        "21": 6,
+        "22": 2,
+        "23": 2,
+        "3": 1,
+        "9": 3
+      },
+      "overall_concern_score": 0.0,
+      "signals": {
+        "committer_author_synchronization": 0.0,
+        "far_future_ratio": 0.0,
+        "hour_distribution_uniformity": 0.0,
+        "span_vs_window_ratio": 0.0,
+        "timezone_uniformity": 0.0,
+        "work_week_uniform": 0.0
+      },
+      "timezone_distribution": {
+        "+0100": 1,
+        "+0200": 3,
+        "+0700": 1,
+        "+0800": 32,
+        "-0300": 1
+      }
+    },
+    "fingerprint": {
+      "distinctive_paths": [],
+      "head_sha": "5c45c3b96796cb27a0cbdaeeaa6bd73b9b60fe1d",
+      "language_histogram": {
+        "(none)": 3,
+        ".cjs": 2,
+        ".css": 1,
+        ".html": 50,
+        ".js": 18,
+        ".json": 5,
+        ".md": 145,
+        ".mjs": 7,
+        ".png": 22,
+        ".svg": 11,
+        ".ts": 43,
+        ".tsx": 34,
+        ".yaml": 2,
+        ".yml": 1
+      },
+      "lockfiles": {
+        "pnpm-lock.yaml": {
+          "sha256": "410912dab34f79ebba3eaea7576a207b086fac2ddbadff3d549c48a3523c8626",
+          "size_bytes": 100009
+        }
+      },
+      "manifests": {
+        "package.json": "open-design"
+      },
+      "readme": {
+        "first_paragraph_excerpt": "> **The open-source alternative to [Claude Design][cd].** Local-first, web-deployable, BYOK at every layer — your existing coding agent (Claude Code, Codex, Cursor Agent, Gemini CLI, OpenCode, Qwen, G",
+        "first_paragraph_sha256": "8bcd2d8243e00025eebe4d9858c9b58fb389698ce600a6060e2cd9176c6e39bb"
+      },
+      "top_paths": [
+        ".github/screenshots/issue-6-fix.png",
+        ".github/workflows/release-beta.yml",
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "CONTRIBUTING.zh-CN.md",
+        "LICENSE",
+        "QUICKSTART.md",
+        "README.md",
+        "README.zh-CN.md",
+        "apps/daemon/acp.js",
+        "apps/daemon/agents.js",
+        "apps/daemon/artifact-manifest.js",
+        "apps/daemon/artifact-manifest.test.ts",
+        "apps/daemon/claude-design-import.js",
+        "apps/daemon/claude-stream.js",
+        "apps/daemon/cli.js",
+        "apps/daemon/copilot-stream.js",
+        "apps/daemon/db.js",
+        "apps/daemon/design-system-preview.js",
+        "apps/daemon/design-system-showcase.js",
+        "apps/daemon/design-systems.js",
+        "apps/daemon/document-preview.js",
+        "apps/daemon/frontmatter.js",
+        "apps/daemon/json-event-stream.js",
+        "apps/daemon/json-event-stream.test.mjs",
+        "apps/daemon/lint-artifact.js",
+        "apps/daemon/package.json",
+        "apps/daemon/projects.js",
+        "apps/daemon/server.js",
+        "apps/daemon/skills.js",
+        "apps/daemon/sse-response.test.mjs",
+        "apps/daemon/vitest.config.ts",
+        "apps/web/app/[[...slug]]/client-app.tsx",
+        "apps/web/app/[[...slug]]/page.tsx",
+        "apps/web/app/layout.tsx",
+        "apps/web/next-env.d.ts",
+        "apps/web/next.config.ts",
+        "apps/web/package.json",
+        "apps/web/public/avatar.png",
+        "apps/web/public/logo.svg",
+        "apps/web/src/App.tsx",
+        "apps/web/src/artifacts/manifest.test.ts",
+        "apps/web/src/artifacts/manifest.ts",
+        "apps/web/src/artifacts/parser.ts",
+        "apps/web/src/artifacts/question-form.ts",
+        "apps/web/src/artifacts/renderer-registry.ts",
+        "apps/web/src/artifacts/types.ts",
+        "apps/web/src/components/AgentIcon.tsx",
+        "apps/web/src/components/AgentPicker.tsx",
+        "apps/web/src/components/AssistantMessage.tsx"
+      ],
+      "total_bytes": 10235800,
+      "total_files": 344,
+      "tree_sha": "bd7c69cf359b58bc2bdbe887d4036837f7fa6e92"
+    },
+    "identity": {
+      "anomalies": [
+        "1 sock-puppet email(s) detected matching known farm patterns: gfdsa0350@yeah.net"
+      ],
+      "anthropic_local_forge_authors": [],
+      "anthropic_local_forge_count": 0,
+      "commit_count": 38,
+      "distinct_authors": 20,
+      "overall_concern_score": 0.4,
+      "signals": {
+        "anthropic_local_forge": 0.0,
+        "single_sole_author_with_high_volume": 0.0,
+        "sock_puppet_email_pattern": 1.0
+      },
+      "sock_puppet_emails": [
+        "gfdsa0350@yeah.net"
+      ],
+      "top_authors": [
+        {
+          "commits": 8,
+          "email": "1043269994@qq.com",
+          "name": "Tom Huang"
+        },
+        {
+          "commits": 4,
+          "email": "279568067+heylakatos@users.noreply.github.com",
+          "name": "lakatos"
+        },
+        {
+          "commits": 4,
+          "email": "56862773+alchemistklk@users.noreply.github.com",
+          "name": "Caprika"
+        },
+        {
+          "commits": 3,
+          "email": "39043006+PerishCode@users.noreply.github.com",
+          "name": "PerishFire"
+        },
+        {
+          "commits": 2,
+          "email": "109605599+Siri-Ray@users.noreply.github.com",
+          "name": "Siri-Ray"
+        },
+        {
+          "commits": 2,
+          "email": "115067719+Aresdgi@users.noreply.github.com",
+          "name": "Aresdgi"
+        },
+        {
+          "commits": 2,
+          "email": "nettee.liu@gmail.com",
+          "name": "nettee"
+        },
+        {
+          "commits": 1,
+          "email": "1043269994@qq.com",
+          "name": "pftom"
+        },
+        {
+          "commits": 1,
+          "email": "1214219989@qq.com",
+          "name": "Lin"
+        },
+        {
+          "commits": 1,
+          "email": "18310027701@163.com",
+          "name": "JoKer049"
+        }
+      ]
+    },
+    "squat": {
+      "anomalies": [],
+      "canonical_owner_exists": null,
+      "canonical_url": null,
+      "overall_concern_score": 0.0,
+      "owner": "nexu-io",
+      "owner_created_at": "2026-02-24T11:02:54Z",
+      "owner_followers": 95,
+      "owner_public_repos": 12,
+      "owner_type": "Organization",
+      "repo_created_at": "2026-04-28T04:25:20Z",
+      "repo_has_pages": false,
+      "repo_pushed_at": "2026-04-30T03:38:27Z",
+      "repo_stars": 4753,
+      "signals": {
+        "owner_freshness_vs_repo": 0.0,
+        "phantom_canonical_url": 0.0,
+        "pushed_at_before_created_at": 0.0,
+        "zero_engagement_at_industrial_scale": 0.0
+      }
+    },
+    "stars": {
+      "error": "stargazer fetch failed"
+    }
+  },
+  "falsification_recipe": "For each anomaly, the per-check JSON above includes the specific evidence that fired. Cross-verify with `entropyx scan`, `kraken <owner>`, and `vajra inspect <fingerprint>` for an independent second-opinion.",
+  "schema": {
+    "name": "tr1.audit",
+    "version": "0.1.0"
+  },
+  "subject": {
+    "head_sha": "5c45c3b96796cb27a0cbdaeeaa6bd73b9b60fe1d",
+    "local_path": "/tmp/ariadne-3957113-nexu-io_open-design",
+    "owner_repo": "nexu-io/open-design",
+    "tree_sha": "bd7c69cf359b58bc2bdbe887d4036837f7fa6e92"
+  },
+  "verdict": {
+    "classification": "clean",
+    "composite_score": 0.15,
+    "per_check_scores": {
+      "dates": 0.0,
+      "identity": 0.4,
+      "squat": 0.0
+    },
+    "primary_concerns": []
+  }
+}

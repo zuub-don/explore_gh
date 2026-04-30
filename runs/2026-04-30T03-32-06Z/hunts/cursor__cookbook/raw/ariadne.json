@@ -1,0 +1,205 @@
+{
+  "captured_at": "2026-04-30T03:56:04.118643404+00:00",
+  "checks": {
+    "dates": {
+      "anomalies": [],
+      "author_date_range": [
+        "2026-04-28T19:38:54+02:00",
+        "2026-04-29T12:28:13-05:00"
+      ],
+      "commit_count": 6,
+      "committer_author_divergent": 0,
+      "committer_date_range": [
+        "2026-04-28T19:38:54+02:00",
+        "2026-04-29T12:28:13-05:00"
+      ],
+      "day_of_week_distribution": {
+        "Tue": 1,
+        "Wed": 5
+      },
+      "far_future_count": 0,
+      "far_future_threshold": "2026-10-27",
+      "hour_distribution": {
+        "1": 1,
+        "12": 1,
+        "17": 1,
+        "19": 1,
+        "2": 1,
+        "8": 1
+      },
+      "overall_concern_score": 0.0,
+      "signals": {
+        "committer_author_synchronization": 0.0,
+        "far_future_ratio": 0.0,
+        "hour_distribution_uniformity": 0.0,
+        "span_vs_window_ratio": 0.0,
+        "timezone_uniformity": 0.0,
+        "work_week_uniform": 0.0
+      },
+      "timezone_distribution": {
+        "+0000": 3,
+        "+0200": 1,
+        "-0500": 1,
+        "-0700": 1
+      }
+    },
+    "fingerprint": {
+      "distinctive_paths": [],
+      "head_sha": "df5f5a05e89a7e63d42fccdc4152c20f5ad97cd3",
+      "language_histogram": {
+        "(none)": 4,
+        ".css": 2,
+        ".ico": 1,
+        ".json": 10,
+        ".md": 5,
+        ".mjs": 6,
+        ".svg": 6,
+        ".ts": 26,
+        ".tsx": 28,
+        ".yaml": 8
+      },
+      "lockfiles": {},
+      "manifests": {},
+      "readme": {
+        "first_paragraph_excerpt": "This repo contains small examples for building with Cursor.",
+        "first_paragraph_sha256": "cf02df22502efd565ec124f5bb88e48a0649dd6385bd32b757dcaa9a0e4dc637"
+      },
+      "top_paths": [
+        "README.md",
+        "sdk/agent-kanban/.gitignore",
+        "sdk/agent-kanban/README.md",
+        "sdk/agent-kanban/components.json",
+        "sdk/agent-kanban/eslint.config.mjs",
+        "sdk/agent-kanban/next-env.d.ts",
+        "sdk/agent-kanban/next.config.ts",
+        "sdk/agent-kanban/package.json",
+        "sdk/agent-kanban/pnpm-lock.yaml",
+        "sdk/agent-kanban/pnpm-workspace.yaml",
+        "sdk/agent-kanban/postcss.config.mjs",
+        "sdk/agent-kanban/scripts/introspect-agent-details.mjs",
+        "sdk/agent-kanban/scripts/introspect-agent-list.mjs",
+        "sdk/agent-kanban/src/app/api/agents/[agentId]/artifacts/download/route.ts",
+        "sdk/agent-kanban/src/app/api/agents/[agentId]/artifacts/media/route.ts",
+        "sdk/agent-kanban/src/app/api/agents/[agentId]/artifacts/route.ts",
+        "sdk/agent-kanban/src/app/api/agents/route.ts",
+        "sdk/agent-kanban/src/app/api/models/route.ts",
+        "sdk/agent-kanban/src/app/api/repositories/route.ts",
+        "sdk/agent-kanban/src/app/api/session/route.ts",
+        "sdk/agent-kanban/src/app/globals.css",
+        "sdk/agent-kanban/src/app/icon.svg",
+        "sdk/agent-kanban/src/app/layout.tsx",
+        "sdk/agent-kanban/src/app/page.tsx",
+        "sdk/agent-kanban/src/components/agent-kanban-app.tsx",
+        "sdk/agent-kanban/src/components/ui/badge.tsx",
+        "sdk/agent-kanban/src/components/ui/button.tsx",
+        "sdk/agent-kanban/src/components/ui/card.tsx",
+        "sdk/agent-kanban/src/components/ui/input.tsx",
+        "sdk/agent-kanban/src/components/ui/scroll-area.tsx",
+        "sdk/agent-kanban/src/components/ui/select.tsx",
+        "sdk/agent-kanban/src/components/ui/separator.tsx",
+        "sdk/agent-kanban/src/components/ui/textarea.tsx",
+        "sdk/agent-kanban/src/lib/agents/http.ts",
+        "sdk/agent-kanban/src/lib/agents/server.ts",
+        "sdk/agent-kanban/src/lib/agents/types.ts",
+        "sdk/agent-kanban/src/lib/utils.ts",
+        "sdk/agent-kanban/tsconfig.json",
+        "sdk/app-builder/.gitignore",
+        "sdk/app-builder/README.md",
+        "sdk/app-builder/components.json",
+        "sdk/app-builder/eslint.config.mjs",
+        "sdk/app-builder/next.config.ts",
+        "sdk/app-builder/package.json",
+        "sdk/app-builder/pnpm-lock.yaml",
+        "sdk/app-builder/pnpm-workspace.yaml",
+        "sdk/app-builder/postcss.config.mjs",
+        "sdk/app-builder/public/file.svg",
+        "sdk/app-builder/public/globe.svg",
+        "sdk/app-builder/public/next.svg"
+      ],
+      "total_bytes": 995231,
+      "total_files": 96,
+      "tree_sha": "00ab12801a7a81adc50a8df15fe58a26a1810953"
+    },
+    "identity": {
+      "anomalies": [],
+      "anthropic_local_forge_authors": [],
+      "anthropic_local_forge_count": 0,
+      "commit_count": 6,
+      "distinct_authors": 4,
+      "overall_concern_score": 0.0,
+      "signals": {
+        "anthropic_local_forge": 0.0,
+        "single_sole_author_with_high_volume": 0.0,
+        "sock_puppet_email_pattern": 0.0
+      },
+      "sock_puppet_emails": [],
+      "top_authors": [
+        {
+          "commits": 3,
+          "email": "cursoragent@cursor.com",
+          "name": "Cursor Agent"
+        },
+        {
+          "commits": 1,
+          "email": "eric@anysphere.co",
+          "name": "ericzakariasson"
+        },
+        {
+          "commits": 1,
+          "email": "lee@leerob.com",
+          "name": "Lee Robinson"
+        },
+        {
+          "commits": 1,
+          "email": "rwashburne@anysphere.co",
+          "name": "rwashburne"
+        }
+      ]
+    },
+    "squat": {
+      "anomalies": [],
+      "canonical_owner_exists": null,
+      "canonical_url": null,
+      "overall_concern_score": 0.0,
+      "owner": "cursor",
+      "owner_created_at": "2023-03-02T07:53:46Z",
+      "owner_followers": 5529,
+      "owner_public_repos": 7,
+      "owner_type": "Organization",
+      "repo_created_at": "2026-04-27T08:27:12Z",
+      "repo_has_pages": false,
+      "repo_pushed_at": "2026-04-29T17:43:57Z",
+      "repo_stars": 1738,
+      "signals": {
+        "owner_freshness_vs_repo": 0.0,
+        "phantom_canonical_url": 0.0,
+        "pushed_at_before_created_at": 0.0,
+        "zero_engagement_at_industrial_scale": 0.0
+      }
+    },
+    "stars": {
+      "error": "stargazer fetch failed"
+    }
+  },
+  "falsification_recipe": "For each anomaly, the per-check JSON above includes the specific evidence that fired. Cross-verify with `entropyx scan`, `kraken <owner>`, and `vajra inspect <fingerprint>` for an independent second-opinion.",
+  "schema": {
+    "name": "tr1.audit",
+    "version": "0.1.0"
+  },
+  "subject": {
+    "head_sha": "df5f5a05e89a7e63d42fccdc4152c20f5ad97cd3",
+    "local_path": "/tmp/ariadne-4000733-cursor_cookbook",
+    "owner_repo": "cursor/cookbook",
+    "tree_sha": "00ab12801a7a81adc50a8df15fe58a26a1810953"
+  },
+  "verdict": {
+    "classification": "clean",
+    "composite_score": 0.0,
+    "per_check_scores": {
+      "dates": 0.0,
+      "identity": 0.0,
+      "squat": 0.0
+    },
+    "primary_concerns": []
+  }
+}

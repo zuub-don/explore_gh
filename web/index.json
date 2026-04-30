@@ -1,0 +1,295 @@
+{
+  "schema": "explore_gh/dashboard@1",
+  "generated_at": "2026-04-30T04:06:25Z",
+  "run_count": 1,
+  "finding_count_total": 3,
+  "runs": [
+    {
+      "run_id": "2026-04-30T03-32-06Z",
+      "actor": "zuub-don",
+      "query": "created:>2026-04-23",
+      "window_days": 7,
+      "top_n": 30,
+      "repo_count": 30,
+      "dev_count": 25,
+      "targets": [
+        {
+          "run_id": "2026-04-30T03-32-06Z",
+          "root_signal": "nexu-io/open-design",
+          "root_type": "repo",
+          "target": "nexu-io/open-design",
+          "owner": "nexu-io",
+          "repo": "open-design",
+          "stars": 4737,
+          "created_at": "2026-04-28T04:25:20Z",
+          "language": "TypeScript",
+          "pre_signals": {
+            "young_account": true,
+            "single_burst": true,
+            "is_org": true,
+            "no_language": false,
+            "archived": false,
+            "fork": false
+          },
+          "handoff": "op-recon",
+          "hunt_dir": "/home/ops/Project/explore_gh/runs/2026-04-30T03-32-06Z/hunts/nexu-io__open-design",
+          "picked_at": "2026-04-30T03:34:05Z",
+          "finding": {
+            "run_id": "2026-04-30T03-32-06Z",
+            "target": "nexu-io/open-design",
+            "verdict_label": "PROBABLE coordinated inauthentic stargazing",
+            "confidence": "PROBABLE",
+            "evidence": {
+              "stargazer_joint_flag_rate": "9/30 (30%)",
+              "operator_attribution": [
+                "clashmeta:3",
+                "live:3",
+                "iptvapi:2",
+                "cfnb:1"
+              ],
+              "cohort": "all-A (mature-dormant)",
+              "cadence_launch_3h_per_hour": [
+                117,
+                114,
+                68
+              ],
+              "sock_puppet_email": "gfdsa0350@yeah.net",
+              "ariadne_identity_score": 0.4,
+              "ariadne_classification": "clean",
+              "entropyx_signal_class_pct_null": 0.754,
+              "entropyx_incident_aftershock_pct": 0.102,
+              "sister_repo_contribution_faker": "nexu-io/auto-github-contributor",
+              "sister_repo_created": "2026-04-23T14:09:34Z (5d before launch)",
+              "operator_persona": {
+                "login": "pftom",
+                "email": "1043269994@qq.com",
+                "account_age_years": 9,
+                "location": "Shanghai, China"
+              }
+            },
+            "interpretation": "Real long-standing developer running launch playbook with paid multi-farm stargazer service + pre-positioned contribution-faker tooling. Code is human-evolved; attention metrics are manipulated.",
+            "falsifiable": true,
+            "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/nexu-io__open-design/",
+            "found_at": "2026-04-30T03:53:09Z"
+          },
+          "verdict_md_path": "runs/2026-04-30T03-32-06Z/hunts/nexu-io__open-design/verdict.md",
+          "raw_dir": "runs/2026-04-30T03-32-06Z/hunts/nexu-io__open-design/raw"
+        },
+        {
+          "run_id": "2026-04-30T03-32-06Z",
+          "root_signal": "freestylefly/awesome-gpt-image-2",
+          "root_type": "repo",
+          "target": "freestylefly/awesome-gpt-image-2",
+          "owner": "freestylefly",
+          "repo": "awesome-gpt-image-2",
+          "stars": 2186,
+          "created_at": "2026-04-25T09:19:13Z",
+          "language": null,
+          "pre_signals": {
+            "young_account": true,
+            "single_burst": true,
+            "is_org": false,
+            "no_language": true,
+            "archived": false,
+            "fork": false
+          },
+          "handoff": "op-recon",
+          "hunt_dir": "/home/ops/Project/explore_gh/runs/2026-04-30T03-32-06Z/hunts/freestylefly__awesome-gpt-image-2",
+          "picked_at": "2026-04-30T03:34:05Z",
+          "finding": {
+            "run_id": "2026-04-30T03-32-06Z",
+            "target": "freestylefly/awesome-gpt-image-2",
+            "verdict_label": "PROBABLE coordinated inauthentic stargazing (mild)",
+            "confidence": "PROBABLE",
+            "evidence": {
+              "stargazer_joint_flag_rate": "4/30 (13.3%)",
+              "operator_attribution": [
+                "clashmeta:1",
+                "iptvapi:1",
+                "karing:1",
+                "cfnb:1"
+              ],
+              "cohort": "all-A",
+              "cadence_launch_5h": [
+                1,
+                2,
+                50,
+                25,
+                22
+              ],
+              "ariadne_classification": "clean",
+              "ariadne_composite": 0.04,
+              "single_author": true,
+              "owner": {
+                "login": "freestylefly",
+                "aka": "苍何",
+                "created": "2018-10-08",
+                "followers": 638
+              }
+            },
+            "interpretation": "Real Chinese AI WeChat influencer using paid multi-farm stargazer service to launch GPT-Image-2 prompt library. Lower magnitude than nexu-io case.",
+            "falsifiable": true,
+            "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/freestylefly__awesome-gpt-image-2/",
+            "found_at": "2026-04-30T03:55:57Z"
+          },
+          "verdict_md_path": "runs/2026-04-30T03-32-06Z/hunts/freestylefly__awesome-gpt-image-2/verdict.md",
+          "raw_dir": "runs/2026-04-30T03-32-06Z/hunts/freestylefly__awesome-gpt-image-2/raw"
+        },
+        {
+          "run_id": "2026-04-30T03-32-06Z",
+          "root_signal": "cursor/cookbook",
+          "root_type": "repo",
+          "target": "cursor/cookbook",
+          "owner": "cursor",
+          "repo": "cookbook",
+          "stars": 1709,
+          "created_at": "2026-04-27T08:27:12Z",
+          "language": "TypeScript",
+          "pre_signals": {
+            "young_account": true,
+            "single_burst": true,
+            "is_org": true,
+            "no_language": false,
+            "archived": false,
+            "fork": false
+          },
+          "handoff": "op-recon",
+          "hunt_dir": "/home/ops/Project/explore_gh/runs/2026-04-30T03-32-06Z/hunts/cursor__cookbook",
+          "picked_at": "2026-04-30T03:34:05Z",
+          "finding": {
+            "run_id": "2026-04-30T03-32-06Z",
+            "target": "cursor/cookbook",
+            "verdict_label": "BENIGN — legitimate corporate launch (Cursor)",
+            "confidence": "CLEAN",
+            "evidence": {
+              "stargazer_joint_flag_rate": "0/30 (0%)",
+              "ariadne_classification": "clean",
+              "ariadne_composite": 0.0,
+              "contributors": [
+                "leerob",
+                "ericzakariasson",
+                "rwashburne",
+                "cursoragent"
+              ],
+              "org_age_years": 3,
+              "role": "negative-control / calibration baseline for this run"
+            },
+            "interpretation": "Zero false positives on a known-good corporate launch. Confirms detector calibration vs the two flagged targets in the same run.",
+            "falsifiable": true,
+            "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/cursor__cookbook/",
+            "found_at": "2026-04-30T04:01:48Z"
+          },
+          "verdict_md_path": "runs/2026-04-30T03-32-06Z/hunts/cursor__cookbook/verdict.md",
+          "raw_dir": "runs/2026-04-30T03-32-06Z/hunts/cursor__cookbook/raw"
+        }
+      ],
+      "target_count": 3,
+      "finding_count": 3,
+      "confidence_hist": {
+        "clean": 1,
+        "probable": 2
+      },
+      "run_dir": "runs/2026-04-30T03-32-06Z",
+      "trending_path": "runs/2026-04-30T03-32-06Z/trending_repos.json"
+    }
+  ],
+  "recent_findings": [
+    {
+      "run_id": "2026-04-30T03-32-06Z",
+      "target": "cursor/cookbook",
+      "verdict_label": "BENIGN — legitimate corporate launch (Cursor)",
+      "confidence": "CLEAN",
+      "evidence": {
+        "stargazer_joint_flag_rate": "0/30 (0%)",
+        "ariadne_classification": "clean",
+        "ariadne_composite": 0.0,
+        "contributors": [
+          "leerob",
+          "ericzakariasson",
+          "rwashburne",
+          "cursoragent"
+        ],
+        "org_age_years": 3,
+        "role": "negative-control / calibration baseline for this run"
+      },
+      "interpretation": "Zero false positives on a known-good corporate launch. Confirms detector calibration vs the two flagged targets in the same run.",
+      "falsifiable": true,
+      "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/cursor__cookbook/",
+      "found_at": "2026-04-30T04:01:48Z"
+    },
+    {
+      "run_id": "2026-04-30T03-32-06Z",
+      "target": "freestylefly/awesome-gpt-image-2",
+      "verdict_label": "PROBABLE coordinated inauthentic stargazing (mild)",
+      "confidence": "PROBABLE",
+      "evidence": {
+        "stargazer_joint_flag_rate": "4/30 (13.3%)",
+        "operator_attribution": [
+          "clashmeta:1",
+          "iptvapi:1",
+          "karing:1",
+          "cfnb:1"
+        ],
+        "cohort": "all-A",
+        "cadence_launch_5h": [
+          1,
+          2,
+          50,
+          25,
+          22
+        ],
+        "ariadne_classification": "clean",
+        "ariadne_composite": 0.04,
+        "single_author": true,
+        "owner": {
+          "login": "freestylefly",
+          "aka": "苍何",
+          "created": "2018-10-08",
+          "followers": 638
+        }
+      },
+      "interpretation": "Real Chinese AI WeChat influencer using paid multi-farm stargazer service to launch GPT-Image-2 prompt library. Lower magnitude than nexu-io case.",
+      "falsifiable": true,
+      "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/freestylefly__awesome-gpt-image-2/",
+      "found_at": "2026-04-30T03:55:57Z"
+    },
+    {
+      "run_id": "2026-04-30T03-32-06Z",
+      "target": "nexu-io/open-design",
+      "verdict_label": "PROBABLE coordinated inauthentic stargazing",
+      "confidence": "PROBABLE",
+      "evidence": {
+        "stargazer_joint_flag_rate": "9/30 (30%)",
+        "operator_attribution": [
+          "clashmeta:3",
+          "live:3",
+          "iptvapi:2",
+          "cfnb:1"
+        ],
+        "cohort": "all-A (mature-dormant)",
+        "cadence_launch_3h_per_hour": [
+          117,
+          114,
+          68
+        ],
+        "sock_puppet_email": "gfdsa0350@yeah.net",
+        "ariadne_identity_score": 0.4,
+        "ariadne_classification": "clean",
+        "entropyx_signal_class_pct_null": 0.754,
+        "entropyx_incident_aftershock_pct": 0.102,
+        "sister_repo_contribution_faker": "nexu-io/auto-github-contributor",
+        "sister_repo_created": "2026-04-23T14:09:34Z (5d before launch)",
+        "operator_persona": {
+          "login": "pftom",
+          "email": "1043269994@qq.com",
+          "account_age_years": 9,
+          "location": "Shanghai, China"
+        }
+      },
+      "interpretation": "Real long-standing developer running launch playbook with paid multi-farm stargazer service + pre-positioned contribution-faker tooling. Code is human-evolved; attention metrics are manipulated.",
+      "falsifiable": true,
+      "artifacts_path": "runs/2026-04-30T03-32-06Z/hunts/nexu-io__open-design/",
+      "found_at": "2026-04-30T03:53:09Z"
+    }
+  ]
+}
